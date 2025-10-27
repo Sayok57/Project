@@ -1,0 +1,476 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border box;
+}
+main{
+    position: absolute;
+    left: 50%;
+    transform:translateX(-50%);
+    top: 2920px;
+    
+}
+.glyph_grid{
+    display: grid;
+    grid-template-columns: repeat(13, 60px);
+    grid-template-rows: 60;
+    border: 5px solid rgba(76, 31, 89, 1) ;
+    width: fit-content;
+    height: 50%;
+    cursor: zoom-in;
+    padding: 10px;
+}
+.glyph_grid > p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 50px;
+  border: 2px solid rgba(233, 168, 255, 1);
+}
+.letter_preview{
+  position: relative;
+  width: 200px;
+  height: 200px;
+}
+
+.letter_preview > p{
+  opacity: 0;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top:185px;
+  left: 405px;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: 200px;
+  font-size: 80px;
+}
+
+/* latin alphabet */
+.letter_preview #AShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #BShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #CShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #DShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #EShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #FShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #GShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #HShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #IShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #JShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #KShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #LShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #MShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #NShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #OShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #PShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #QShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #RShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #SShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #TShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #UShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #VShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #WShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #XShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #YShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #ZShow {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+/* russian alphabte*/
+.letter_preview #Show1 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show2 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show3 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show4 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show5 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show6 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show7 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show8 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show9 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show10 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show11 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show12 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show13 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show14 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show15 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show16 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show17 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show18 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show19 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show20 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show21 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show22 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show23 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show24 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show25 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show26 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show27 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show28 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show29 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show30 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show31 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show32 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.letter_preview #Show33 {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+/* latin alphabet animation*/
+main:has(.glyph_grid #Aa:hover) .letter_preview #AShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Bb:hover) .letter_preview #BShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Cc:hover) .letter_preview #CShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Dd:hover) .letter_preview #DShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Ee:hover) .letter_preview #EShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Ff:hover) .letter_preview #FShow {
+  opacity: 1;
+}
+
+main:has(.glyph_grid #Gg:hover) .letter_preview #GShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Hh:hover) .letter_preview #HShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Ii:hover) .letter_preview #IShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Jj:hover) .letter_preview #JShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Kk:hover) .letter_preview #KShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Ll:hover) .letter_preview #LShow {
+  opacity: 1;
+}
+
+main:has(.glyph_grid #Mm:hover) .letter_preview #MShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Nn:hover) .letter_preview #NShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Oo:hover) .letter_preview #OShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Pp:hover) .letter_preview #PShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Qq:hover) .letter_preview #QShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Rr:hover) .letter_preview #RShow {
+  opacity: 1;
+}
+
+main:has(.glyph_grid #Ss:hover) .letter_preview #SShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Tt:hover) .letter_preview #TShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Uu:hover) .letter_preview #UShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Vv:hover) .letter_preview #VShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Ww:hover) .letter_preview #WShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Xx:hover) .letter_preview #XShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Yy:hover) .letter_preview #YShow {
+  opacity: 1;
+}
+main:has(.glyph_grid #Zz:hover) .letter_preview #ZShow {
+  opacity: 1;
+}
+
+/* russian alphabet animation*/
+main:has(.glyph_grid #s1:hover) .letter_preview #Show1 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s2:hover) .letter_preview #Show2 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s3:hover) .letter_preview #Show3 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s4:hover) .letter_preview #Show4 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s5:hover) .letter_preview #Show5 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s6:hover) .letter_preview #Show6 {
+  opacity: 1;
+}
+
+main:has(.glyph_grid #s7:hover) .letter_preview #Show7 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s8:hover) .letter_preview #Show8 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s9:hover) .letter_preview #Show9 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s10:hover) .letter_preview #Show10 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s11:hover) .letter_preview #Show11 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s12:hover) .letter_preview #Show12 {
+  opacity: 1;
+}
+
+main:has(.glyph_grid #s13:hover) .letter_preview #Show13 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s14:hover) .letter_preview #Show14 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s15:hover) .letter_preview #Show15 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s16:hover) .letter_preview #Show16 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s17:hover) .letter_preview #Show17 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s18:hover) .letter_preview #Show18 {
+  opacity: 1;
+}
+
+main:has(.glyph_grid #s19:hover) .letter_preview #Show19 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s20:hover) .letter_preview #Show20 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s21:hover) .letter_preview #Show21 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s22:hover) .letter_preview #Show22 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s23:hover) .letter_preview #Show23 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s24:hover) .letter_preview #Show24 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s25:hover) .letter_preview #Show25 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s26:hover) .letter_preview #Show26 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s27:hover) .letter_preview #Show27 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s28:hover) .letter_preview #Show28 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s29:hover) .letter_preview #Show29 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s30:hover) .letter_preview #Show30 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s31:hover) .letter_preview #Show31 {
+  opacity: 1;
+}
+
+main:has(.glyph_grid #s32:hover) .letter_preview #Show32 {
+  opacity: 1;
+}
+main:has(.glyph_grid #s33:hover) .letter_preview #Show33 {
+  opacity: 1;
+}

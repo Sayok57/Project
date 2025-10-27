@@ -1,0 +1,28 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_294_2)">
+<circle cx="68.2728" cy="64.6881" r="57.9867" fill="#5C3268"/>
+<circle cx="61.4975" cy="61.4997" r="57.6293" fill="#B668CD"/>
+<path d="M61.4971 29.2253C79.3216 29.2253 93.7715 43.6752 93.7715 61.4998C93.7715 79.3243 79.3216 93.7742 61.4971 93.7742C43.6725 93.7742 29.2227 79.3243 29.2227 61.4998C29.2227 43.6752 43.6725 29.2253 61.4971 29.2253Z" stroke="white" stroke-width="3.46142"/>
+<rect width="1.43179" height="23.6245" transform="matrix(1 0 0 -1 61.5 119.129)" fill="white"/>
+<rect width="1.43179" height="23.6245" transform="matrix(1 0 0 -1 61.5 119.129)" fill="white"/>
+<rect x="95.5049" y="62.2158" width="1.43179" height="23.6245" transform="rotate(-90 95.5049 62.2158)" fill="white"/>
+<rect x="95.5049" y="62.2158" width="1.43179" height="23.6245" transform="rotate(-90 95.5049 62.2158)" fill="white"/>
+<rect x="3.86816" y="62.2158" width="1.43179" height="23.6245" transform="rotate(-90 3.86816 62.2158)" fill="white"/>
+<rect x="3.86816" y="62.2158" width="1.43179" height="23.6245" transform="rotate(-90 3.86816 62.2158)" fill="white"/>
+<rect width="1.43179" height="23.6245" transform="matrix(1 0 0 -1 61.5 27.4949)" fill="white"/>
+<rect width="1.43179" height="23.6245" transform="matrix(1 0 0 -1 61.5 27.4949)" fill="white"/>
+<rect width="1.43179" height="23.6245" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 102.25 102.25)" fill="white"/>
+<rect width="1.43179" height="23.6245" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 102.25 102.25)" fill="white"/>
+<rect x="86.0508" y="37.9612" width="1.43179" height="23.6245" transform="rotate(-135 86.0508 37.9612)" fill="white"/>
+<rect x="86.0508" y="37.9612" width="1.43179" height="23.6245" transform="rotate(-135 86.0508 37.9612)" fill="white"/>
+<rect x="21.2559" y="102.756" width="1.43179" height="23.6245" transform="rotate(-135 21.2559 102.756)" fill="white"/>
+<rect x="21.2559" y="102.756" width="1.43179" height="23.6245" transform="rotate(-135 21.2559 102.756)" fill="white"/>
+<rect width="1.43179" height="23.6245" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 37.4561 37.4546)" fill="white"/>
+<rect width="1.43179" height="23.6245" transform="matrix(0.707107 -0.707107 -0.707107 -0.707107 37.4561 37.4546)" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_294_2">
+<rect width="128" height="128" fill="white"/>
+</clipPath>
+</defs>
+</svg>
